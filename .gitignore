@@ -1,0 +1,41 @@
+# Compiled files
+*.exe
+*.out
+*.class
+*.jar
+*.dll
+
+# IDE files
+.vscode/
+.vs/
+.idea/
+*.iml
+
+# Build directories
+build/
+bin/
+target/
+dist/
+
+# Test results
+test-results/
+coverage/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Documentation
+docs/generated/
